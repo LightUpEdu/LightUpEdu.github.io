@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LightUp Edu — One Spark, A Network of Wisdom</title>
+<meta name="description" content="LightUp Edu is a non-profit academic support network connecting motivated high school student volunteers with younger learners, guided by student mentors. Igniting potential. Multiplying success.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/styles.css?v=17">
+
+<!-- Inline flame favicon -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23f59e0b' d='M12 2c1 3-2 4-2 7a4 4 0 0 0 8 0c0-1-.5-2-1-2 1 4-1 6-3 6a3 3 0 0 1-3-3c0-2 2-3 2-5-2 1-4 3-4 6a5 5 0 0 0 10 0c0-5-5-6-7-9z'/%3E%3C/svg%3E">
+</head>
+<!-- data-asset-version bumps on every significant change, and js/include.js
+     appends it to every section fetch — this forces browsers to treat
+     edited files as brand-new URLs instead of serving a stale cached copy. -->
+<body data-asset-version="21">
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- One long scrolling page — every section below lives in its own file
+     under sections/ and is injected at load time by js/include.js, in the
+     same order the header nav lists them. Edit a section's file directly
+     without touching this shell or any other section. -->
+<div data-include="sections/header.html"></div>
+
+<main id="main">
+  <div data-include="sections/landingpage.html"></div>
+  <div data-include="sections/mission.html"></div>
+  <div data-include="sections/team.html"></div>
+  <div data-include="sections/model.html"></div>
+  <div data-include="sections/get-involved.html"></div>
+  <div data-include="sections/contact.html"></div>
+</main>
+
+<div data-include="sections/footer.html"></div>
+
+<!-- Static, not fetched — sections/footer.html loads lazily along with the
+     rest of the page's content, but this button needs to be usable long
+     before a visitor scrolls that far. -->
+<button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script src="js/include.js?v=15"></script>
+<script src="js/main.js?v=16"></script>
+</body>
+</html>
